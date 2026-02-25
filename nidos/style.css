@@ -1,0 +1,105 @@
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.pesquisa{
+    display: flex;
+    justify-self: flex-end;
+}
+
+header {
+    display: flex;
+    background-color: darkslategray;
+    color: aliceblue;
+    align-items: flex-end;
+    margin: 0px;
+    justify-content: space-between;
+}
+.cabra{
+    border-radius: 200px;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.site-content{
+    flex: 1;
+}
+.motto{
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+@keyframes pulse {
+    0% {
+        transform: translateX(0) rotateY(0deg);
+    }
+    20% {
+        transform: translateX(1000px) rotateY(0deg);
+    }
+    40% {
+        transform: translateX(1000px) rotateY(180deg);
+    }
+    60% {
+        transform: translateX(0px) rotateY(180deg);
+    }
+    80% {
+        transform: translateX(0) rotateY(180deg);
+    }
+    100% {
+        transform: translateX(0) rotateY(0deg);
+    }
+}
+logo {
+    display: flex;
+    align-items: center;
+}
+#cabra:active{
+    animation: pulse 10s infinite;
+}
+
+.pages{
+    margin-bottom: 10px;
+    margin-right: 100px;
+}
+.header-left{
+    padding: 20px;
+    background-color: chocolate;
+    width: 20%;
+}
+.header-right{
+    width: 80%;
+}
+.abas{
+    display: flex;
+    justify-content: space-around;
+    background-color: brown;
+    width: 100%;
+    padding-top: 10px;
+}
+.dark{
+    display: grid;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    background-color:rgb(18, 18, 85);
+    color: cadetblue;
+}
+.bright{
+    display: grid;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    background-color: cadetblue;
+    color:rgb(18, 18, 85);
+}
+section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+a{
+    color: cadetblue;
+    text-decoration: none;
+}
